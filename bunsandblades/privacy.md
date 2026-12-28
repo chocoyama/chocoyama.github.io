@@ -20,7 +20,7 @@ chocoyama（個人開発者。以下「運営者」）は、ゲームアプリ�
 | プレイヤーID | Unity Gaming Services が発行する、利用者ごとの識別子 | 初めて起動したとき |
 | ゲームのデータ | 進み具合、持ち物、設定など | 遊んでいる間 |
 | 連携したアカウント | Apple アカウントと連携したときに Apple が発行する識別子（氏名とメールアドレスは求めません） | 連携を選んだとき |
-| 広告に関する情報 | 広告識別子（IDFA。iOS のトラッキングを許可した場合のみ）、IP アドレス、端末の情報、おおよその地域、広告の表示・視聴の記録 | 動画広告の準備をするとき、見るとき |
+| 広告に関する情報 | 広告識別子（IDFA。iOS のトラッキングを許可した場合のみ）、IP アドレス、端末の情報、おおよその地域、広告の表示・視聴の記録、アプリ内での購入の記録 | 動画広告の準備をするとき、見るとき |
 | 年齢の範囲 | 13歳未満・13〜15歳・16〜17歳・18歳以上などの区分（生年月日は受け取りません）。年齢の確認が法律で求められる地域の方だけ、Apple の仕組みを通じて受け取ります | 起動したとき |
 | 広告の報告 | 報告フォームに書かれた内容 | 不適切な広告を報告したとき |
 
@@ -89,7 +89,7 @@ chocoyama (an individual developer; "we") handles information about users of the
 | Player ID | An identifier issued to each user by Unity Gaming Services | On first launch |
 | Game data | Progress, items, settings, etc. | While you play |
 | Linked account | An identifier issued by Apple when you link your Apple Account (we do not request your name or email address) | When you choose to link |
-| Advertising data | Advertising identifier (IDFA, only if you allow tracking), IP address, device information, approximate region, ad impressions and views | When a video ad is prepared or shown |
+| Advertising data | Advertising identifier (IDFA, only if you allow tracking), IP address, device information, approximate region, ad impressions and views, in-app purchase history | When a video ad is prepared or shown |
 | Age range | A range such as under 13, 13–15, 16–17, or 18 and over (never your date of birth). Received through Apple's system only from people in regions where the law requires an age check | On launch |
 | Ad reports | What you write in the report form | When you report an inappropriate ad |
 
