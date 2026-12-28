@@ -124,7 +124,7 @@ Each service receives the information it needs and handles it under its provider
 
 - Video ads play only when you choose to watch them.
 - You can play the App, and receive the same ad rewards, without allowing tracking. You can change this at any time in iOS Settings → Privacy & Security → Tracking.
-- **Do Not Sell or Share My Personal Information:** you can opt out of the sale and sharing of your information for advertising by turning off "広告の情報共有" (ad data sharing) in the App's settings. Opting out does not change the game or the ad rewards. An opt-out is passed to the ad companies from the next ad that is loaded. Turning sharing back on takes effect the next time you launch the App.
+- **Do Not Sell or Share My Personal Information:** you can opt out of the sale and sharing of your information for advertising by turning off "Share Ad Data" in the App's settings. Opting out does not change the game or the ad rewards. An opt-out is passed to the ad companies from the next ad that is loaded. Turning sharing back on takes effect the next time you launch the App.
 
 ## 5. Children
 
