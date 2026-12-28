@@ -9,7 +9,7 @@ permalink: /bunsandblades/privacy/
 
 # BUNS & BLADES プライバシーポリシー
 
-制定日: 2026年12月27日
+制定日: 2026年12月27日（改定日: 2026年12月28日）
 
 chocoyama（個人開発者。以下「運営者」）は、ゲームアプリ「BUNS & BLADES」（以下「本アプリ」）の利用者の情報を、以下のとおり扱います。
 
@@ -23,6 +23,7 @@ chocoyama（個人開発者。以下「運営者」）は、ゲームアプリ�
 | 広告に関する情報 | 広告識別子（IDFA。iOS のトラッキングを許可した場合のみ）、IP アドレス、端末の情報、おおよその地域、広告の表示・視聴の記録、アプリ内での購入の記録 | 動画広告の準備をするとき、見るとき |
 | 年齢の範囲 | 13歳未満・13〜15歳・16〜17歳・18歳以上などの区分（生年月日は受け取りません）。年齢の確認が法律で求められる地域の方だけ、Apple の仕組みを通じて受け取ります | 起動したとき |
 | 広告の報告 | 報告フォームに書かれた内容 | 不適切な広告を報告したとき |
+| 動作の記録 | クラッシュやエラーの内容、動作の速さなどの計測、遊んだ時間帯と長さ、端末の機種と OS の版、アプリをインストールするごとに付く識別子 | 遊んでいる間、不具合が起きたとき |
 
 運営者は、住所・電話番号・クレジットカード番号を取得しません。
 
@@ -32,12 +33,14 @@ chocoyama（個人開発者。以下「運営者」）は、ゲームアプリ�
 2. 動画広告を表示し、効果の測定と不正の防止を行うため
 3. 年齢に合わせて広告の出し方を変えるため（年齢の範囲は端末の中だけで使い、運営者のサーバーにも広告会社にも送りません）
 4. 不適切な広告の報告とお問い合わせに対応するため
+5. 不具合の原因を調べ、動作を改善するため
 
 ## 3. 利用している外部サービス
 
 | サービス | 提供元 | 用途 | プライバシーポリシー |
 | --- | --- | --- | --- |
 | Unity Gaming Services | Unity Technologies | プレイヤーの識別、データの保存、サーバーの処理 | [リンク](https://unity.com/legal/game-player-and-app-user-privacy-policy) |
+| Unity の診断機能（Diagnostics） | Unity Technologies | 不具合と動作の記録 | [リンク](https://unity.com/legal/game-player-and-app-user-privacy-policy) |
 | Unity LevelPlay・Unity Ads | Unity Technologies（ironSource を含む） | 動画広告の配信 | [Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy)・[ironSource](https://www.is.com/privacy-policy/) |
 | Sign in with Apple | Apple Inc. | 引き継ぎのためのアカウント連携 | [リンク](https://www.apple.com/legal/privacy/) |
 | Google フォーム | Google LLC | 不適切な広告の報告 | [リンク](https://policies.google.com/privacy) |
@@ -58,7 +61,8 @@ chocoyama（個人開発者。以下「運営者」）は、ゲームアプリ�
 
 - ゲームのデータは、本アプリの提供を終えるまで、または削除されるまで保存します。
 - アプリの設定画面からアカウントを削除すると、サーバーに保存したゲームのデータとプレイヤーIDを削除します。
-- 広告の情報は、各外部サービスが定める期間だけ保存されます。
+- 広告の情報と動作の記録は、各外部サービスが定める期間だけ保存されます。
+- 動作の記録は、本アプリの中では止められません。本アプリを端末から削除すると、新しい記録は送られなくなります。
 
 ## 7. データの開示・訂正・削除の窓口
 
@@ -78,7 +82,7 @@ chocoyama（個人開発者。以下「運営者」）は、ゲームアプリ�
 
 # BUNS & BLADES Privacy Policy
 
-Effective date: December 27, 2026
+Effective date: December 27, 2026 (last updated: December 28, 2026)
 
 chocoyama (an individual developer; "we") handles information about users of the game app "BUNS & BLADES" ("the App") as described below.
 
@@ -92,6 +96,7 @@ chocoyama (an individual developer; "we") handles information about users of the
 | Advertising data | Advertising identifier (IDFA, only if you allow tracking), IP address, device information, approximate region, ad impressions and views, in-app purchase history | When a video ad is prepared or shown |
 | Age range | A range such as under 13, 13–15, 16–17, or 18 and over (never your date of birth). Received through Apple's system only from people in regions where the law requires an age check | On launch |
 | Ad reports | What you write in the report form | When you report an inappropriate ad |
+| Diagnostic data | Crash and error details, performance measurements, when and how long you play, device model and OS version, and an identifier assigned to each installation of the App | While you play, and when a problem occurs |
 
 We do not collect your postal address, phone number or payment card details.
 
@@ -101,12 +106,14 @@ We do not collect your postal address, phone number or payment card details.
 2. To show video ads, measure their performance and prevent fraud
 3. To adjust how ads are shown based on age (the age range is used only on your device and is not sent to our servers or to ad companies)
 4. To respond to ad reports and inquiries
+5. To investigate problems and improve how the App runs
 
 ## 3. Third-party services
 
 | Service | Provider | Purpose | Privacy policy |
 | --- | --- | --- | --- |
 | Unity Gaming Services | Unity Technologies | Player identification, data storage, server processing | [Link](https://unity.com/legal/game-player-and-app-user-privacy-policy) |
+| Unity Diagnostics | Unity Technologies | Crash, error and performance records | [Link](https://unity.com/legal/game-player-and-app-user-privacy-policy) |
 | Unity LevelPlay and Unity Ads | Unity Technologies (including ironSource) | Video ads | [Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy), [ironSource](https://www.is.com/privacy-policy/) |
 | Sign in with Apple | Apple Inc. | Account linking for data transfer | [Link](https://www.apple.com/legal/privacy/) |
 | Google Forms | Google LLC | Reports of inappropriate ads | [Link](https://policies.google.com/privacy) |
@@ -127,7 +134,8 @@ The App is not directed to children under 13. When we receive an age range, we s
 
 - We keep game data until the App is discontinued or the data is deleted.
 - Deleting your account in the App's settings deletes your game data and Player ID from the server.
-- Advertising data is kept for the period set by each third-party service.
+- Advertising data and diagnostic data are kept for the period set by each third-party service.
+- Diagnostic data cannot be turned off within the App. Deleting the App from your device stops new records from being sent.
 
 ## 7. Access, correction and deletion requests
 
